@@ -1,7 +1,7 @@
 # General VIM Usage
 
 # Leader
-In this vimrc ',' is the leader. 
+In this vimrc `',' a comma` is the leader. 
 
 # Delete
 `dd` to delete the current line.  
