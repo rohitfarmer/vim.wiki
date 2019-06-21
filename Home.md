@@ -15,6 +15,10 @@ In this vimrc `',' a comma` is the leader.
 `/searchterm` to search. m to navigate to the next position. M to navigate to the previous position.  
 `%s/searchterm/replaceterm/g` search and replace globally. If you don't use g then it will only replace the first instance only. Use c with g for vim to ask you every time it replaces the next search term.
 
+# Indentations
+`ctrl + t, ctrl + d` Indent current line forward, backwards (insert mode).  
+`shift >>, shift <<` Indent current line/block forward, backwards (normal mode and visual mode).  
+
 # Tab Windows
 `vim -p test.py test.R` opens multiple files in their respective tabs.  
 more information at
